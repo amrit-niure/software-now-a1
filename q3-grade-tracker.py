@@ -1,3 +1,10 @@
+# Group Name: DAN/EXT 35
+# Group Members: 
+#  1: Amrit Niure (s396426)
+#  2: Dipesh Wagle (s394745)
+#  3: Avash Aryal (s396741)
+#  4: Prabesh Shrestha (s396742)
+
 # Ask how many students
 num_students = int(input("How many students? (3-10): "))
 while num_students < 3 or num_students > 10:

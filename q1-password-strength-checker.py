@@ -1,5 +1,10 @@
-# Group Name: DAN/EXT 25
-# Group Members:
+# Group Name: DAN/EXT 35
+# Group Members: 
+#  1: Amrit Niure (s396426)
+#  2: Dipesh Wagle (s394745)
+#  3: Avash Aryal (s396741)
+#  4: Prabesh Shrestha (s396742)
+
 
 def check_password_strength():
     """Classify password strength based on assignment rules."""
